@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Hide YouTube Watch and Play",
+  "version": "1.0.0",
+  "description": "Hides the Watch and Play games shelf on YouTube.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.youtube.com/*",
+        "https://m.youtube.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
